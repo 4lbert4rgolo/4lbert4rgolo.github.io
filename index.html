@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Albert Argolo | Analista de TI e Desenvolvedor PHP</title>
+  <meta name="description" content="Portfólio de Albert Argolo: Analista de TI, suporte e infraestrutura, desenvolvedor PHP e Laravel. Projetos AlpDesk e TPMobile.">
+
+  <!-- Fontes do Google: Space Grotesk para títulos e Inter para o texto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== CABEÇALHO / MENU ===== -->
+  <header class="topo" id="topo">
+    <nav class="nav container">
+      <a href="#inicio" class="logo">AA<span>.</span></a>
+
+      <!-- Botão hambúrguer: só aparece no celular (ver CSS) -->
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="menuLinks">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#experiencia">Experiência</a></li>
+        <li><a href="#contato" class="nav-cta">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== INÍCIO (HERO) ===== -->
+    <section class="hero container" id="inicio">
+      <div class="hero-texto">
+        <p class="hero-ola">Olá, eu sou</p>
+        <h1>Albert Argolo</h1>
+        <p class="hero-titulo">Analista de TI <span>|</span> Suporte e Infraestrutura <span>|</span> Desenvolvedor PHP &amp; Laravel</p>
+        <p class="hero-resumo">
+          Atuo no TI de uma concessionária com 9 lojas, entre o suporte aos usuários e o desenvolvimento
+          de sistemas que resolvem problemas reais da operação.
+        </p>
+        <div class="hero-botoes">
+          <a href="#projetos" class="btn btn-primario">Ver projetos</a>
+          <a href="#contato" class="btn btn-secundario">Fale comigo</a>
+        </div>
+        <ul class="hero-redes">
+          <li><a href="https://github.com/4lbert4rgolo" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/albert-argolo" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:albertsilvadeargolo@gmail.com">E-mail</a></li>
+        </ul>
+      </div>
+
+      <div class="hero-foto">
+        <img src="img/foto.jpg" alt="Foto de Albert Argolo" width="300" height="300">
+      </div>
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section class="secao container revelar" id="sobre">
+      <h2 class="secao-titulo"><span>01.</span> Sobre mim</h2>
+      <div class="sobre-grid">
+        <div class="sobre-texto">
+          <p>
+            Sou Analista de TI na <strong>Litiz Motos Yamaha</strong> desde 2023 e graduado em
+            <strong>Análise e Desenvolvimento de Sistemas</strong> pela Estácio. Cuido do suporte técnico
+            e da infraestrutura das 9 lojas da concessionária e da sustentação do DMS Microwork Cloud.
+          </p>
+          <p>
+            Fora do suporte, gosto de criar sistemas: desenvolvi o <strong>AlpDesk</strong>, para organizar
+            os chamados e o inventário de TI, e o <strong>TPMobile</strong>, um app de escalas para um grupo
+            de voluntários que já passou por 13 versões.
+          </p>
+          <p>Hoje estou aprofundando meus estudos em Python, JavaScript e segurança da informação.</p>
+        </div>
+
+        <!-- Números em destaque: o JavaScript anima a contagem (data-alvo) -->
+        <ul class="numeros">
+          <li><strong class="contador" data-alvo="9">0</strong><span>lojas atendidas</span></li>
+          <li><strong class="contador" data-alvo="3">0</strong><span>anos na área de TI</span></li>
+          <li><strong class="contador" data-alvo="13">0</strong><span>versões do TPMobile</span></li>
+          <li><strong class="contador" data-alvo="11">0</strong><span>certificações</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PROJETOS ===== -->
+    <section class="secao container revelar" id="projetos">
+      <h2 class="secao-titulo"><span>02.</span> Projetos</h2>
+
+      <!-- Projeto 1: TPMobile -->
+      <article class="projeto">
+        <div class="projeto-cabecalho">
+          <h3>TPMobile</h3>
+          <p class="projeto-sub">App web de escalas para um grupo de voluntários</p>
+        </div>
+
+        <div class="projeto-corpo">
+          <div class="projeto-info">
+            <h4>O problema</h4>
+            <p>A disponibilidade era votada numa enquete no grupo e a escala era montada à mão, toda semana.</p>
+
+            <h4>A solução</h4>
+            <ul class="lista-check">
+              <li>Votação em dois passos: primeiro os horários, depois os locais</li>
+              <li>Geração automática da escala, com equilíbrio entre as semanas</li>
+              <li>Lembrete pelo WhatsApp para quem ainda não votou</li>
+              <li>"Minha escala" integrada ao Google Agenda</li>
+              <li>Pedidos de troca com sugestão de substitutos</li>
+              <li>Perfis de acesso, auditoria, backup e aviso de privacidade</li>
+              <li>Instalável no celular (PWA) e funcional com internet fraca</li>
+            </ul>
+
+            <h4>Resultado</h4>
+            <p><strong>13 versões e 22 commits</strong> em duas semanas, cada uma nascida de um pedido real de quem usa.</p>
+
+            <ul class="tags">
+              <li>JavaScript</li><li>Firebase</li><li>PWA</li><li>GitHub Actions</li>
+            </ul>
+            <a href="https://github.com/4lbert4rgolo/TPMobile" class="link-seta" target="_blank" rel="noopener">Ver código no GitHub</a>
+          </div>
+
+          <!-- Galeria antes/depois: clique abre a imagem ampliada (lightbox) -->
+          <div class="projeto-galeria">
+            <p class="galeria-legenda">Antes (v2.4) e depois (v3.2)</p>
+            <div class="galeria-grade">
+              <figure><img src="img/tpmobile-v24-votar.jpg" alt="TPMobile v2.4, tela de votar" loading="lazy"><figcaption>v2.4 · Votar</figcaption></figure>
+              <figure><img src="img/tpmobile-v32-votar.jpg" alt="TPMobile v3.2, tela de votar" loading="lazy"><figcaption>v3.2 · Votar</figcaption></figure>
+              <figure><img src="img/tpmobile-v24-escala.jpg" alt="TPMobile v2.4, tela de escala" loading="lazy"><figcaption>v2.4 · Escala</figcaption></figure>
+              <figure><img src="img/tpmobile-v32-escala.jpg" alt="TPMobile v3.2, tela de escala" loading="lazy"><figcaption>v3.2 · Escala</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Projeto 2: AlpDesk -->
+      <article class="projeto">
+        <div class="projeto-cabecalho">
+          <h3>AlpDesk</h3>
+          <p class="projeto-sub">Sistema de help desk e inventário de TI</p>
+        </div>
+
+        <div class="projeto-corpo">
+          <div class="projeto-info">
+            <h4>O problema</h4>
+            <p>Chamados chegavam por WhatsApp, e-mail e corredor, e os equipamentos das 9 lojas eram controlados em planilha.</p>
+
+            <h4>A solução</h4>
+            <ul class="lista-check">
+              <li>Abertura e acompanhamento de chamados, com painel "Minhas tarefas"</li>
+              <li>Inventário de equipamentos separado por loja, com importação de planilha</li>
+              <li>Tarefas vinculadas aos equipamentos</li>
+              <li>Usuários e grupos de acesso</li>
+              <li>Login e cadastro seguros com Laravel Jetstream</li>
+            </ul>
+
+            <ul class="tags">
+              <li>PHP</li><li>Laravel</li><li>MySQL</li><li>Jetstream</li><li>Bootstrap</li><li>Laragon</li>
+            </ul>
+          </div>
+
+          <!-- Espaço reservado até ter prints com dados fictícios -->
+          <div class="projeto-galeria">
+            <div class="placeholder">
+              <p>Prints em breve</p>
+              <small>Telas com dados fictícios, para preservar as informações da empresa.</small>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== HABILIDADES ===== -->
+    <section class="secao container revelar" id="habilidades">
+      <h2 class="secao-titulo"><span>03.</span> Habilidades</h2>
+      <div class="habilidades-grid">
+        <div class="card">
+          <h3>Suporte e Infraestrutura</h3>
+          <ul class="tags">
+            <li>Suporte técnico</li><li>Help Desk</li><li>Manutenção de computadores</li>
+            <li>Acesso remoto</li><li>Infraestrutura de TI</li><li>Inventário de equipamentos</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Desenvolvimento</h3>
+          <ul class="tags">
+            <li>PHP</li><li>Laravel</li><li>JavaScript</li><li>HTML e CSS</li>
+            <li>MySQL</li><li>Firebase</li><li>Python</li><li>Java</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Ferramentas e Sistemas</h3>
+          <ul class="tags">
+            <li>Git e GitHub</li><li>Laragon</li><li>Microwork Cloud (DMS)</li>
+            <li>Motocon</li><li>Bootstrap</li><li>Segurança da informação</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIÊNCIA E FORMAÇÃO ===== -->
+    <section class="secao container revelar" id="experiencia">
+      <h2 class="secao-titulo"><span>04.</span> Experiência e formação</h2>
+
+      <div class="linha-tempo">
+        <div class="item">
+          <span class="data">nov. 2023 – atual</span>
+          <h3>Analista de TI · Litiz Motos Yamaha</h3>
+          <p>Suporte técnico e infraestrutura para 9 lojas, sustentação do DMS Microwork Cloud, orçamentos de equipamentos e desenvolvimento do AlpDesk.</p>
+        </div>
+        <div class="item">
+          <span class="data">jan. 2023 – ago. 2023</span>
+          <h3>Auxiliar administrativo · Yamaha Motofácil</h3>
+        </div>
+        <div class="item">
+          <span class="data">dez. 2021 – dez. 2022</span>
+          <h3>Jovem aprendiz · Yamaha Motofácil</h3>
+        </div>
+        <div class="item item-formacao">
+          <span class="data">2024 – 2026</span>
+          <h3>Análise e Desenvolvimento de Sistemas · Estácio</h3>
+          <p>Graduação concluída.</p>
+        </div>
+      </div>
+
+      <h3 class="sub-titulo">Certificações</h3>
+      <ul class="certificados">
+        <li><strong>Formação Hacker</strong><span>Udemy · 2026</span></li>
+        <li><strong>DevFest 2024</strong><span>GDG Salvador · 2024</span></li>
+        <li><strong>Administração de Banco de Dados</strong><span>Senac Bahia · 2022</span></li>
+        <li><strong>Programação para Internet com HTML5 e CSS3</strong><span>DIO · 2022</span></li>
+        <li><strong>Introdução ao Spring Boot</strong><span>DIO · 2021</span></li>
+        <li><strong>Banco de Dados com JDBC</strong><span>DIO · 2021</span></li>
+        <li><strong>Estrutura de Dados e Algoritmos</strong><span>DIO · 2021</span></li>
+        <li><strong>Desenvolvimento básico em Java</strong><span>DIO · 2021</span></li>
+        <li><strong>Lógica de programação essencial</strong><span>DIO · 2021</span></li>
+        <li><strong>Introdução ao Git e ao GitHub</strong><span>DIO · 2021</span></li>
+        <li><strong>HTML e CSS na prática</strong><span>Fundação Bradesco · 2021</span></li>
+      </ul>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section class="secao container revelar contato" id="contato">
+      <h2 class="secao-titulo"><span>05.</span> Contato</h2>
+      <p class="contato-texto">Está procurando alguém para TI ou desenvolvimento? Vamos conversar.</p>
+      <div class="contato-botoes">
+        <a href="mailto:albertsilvadeargolo@gmail.com" class="btn btn-primario">albertsilvadeargolo@gmail.com</a>
+        <!-- Botão que copia o e-mail (ver script.js) -->
+        <button class="btn btn-secundario" id="copiarEmail" data-email="albertsilvadeargolo@gmail.com">Copiar e-mail</button>
+      </div>
+      <ul class="hero-redes contato-redes">
+        <li><a href="https://github.com/4lbert4rgolo" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/albert-argolo" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>© <span id="ano"></span> Albert Argolo · Feito com HTML, CSS e JavaScript</p>
+  </footer>
+
+  <!-- Lightbox: janela que mostra a imagem ampliada -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada" hidden>
+    <button class="lightbox-fechar" id="lightboxFechar" aria-label="Fechar">&times;</button>
+    <img src="" alt="" id="lightboxImg">
+    <p id="lightboxLegenda"></p>
+  </div>
+
+  <!-- Aviso rápido (toast) que aparece ao copiar o e-mail -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
