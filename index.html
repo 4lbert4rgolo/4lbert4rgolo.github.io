@@ -76,7 +76,8 @@
           <p>
             Fora do suporte, gosto de criar sistemas: desenvolvi o <strong>AlpDesk</strong>, para organizar
             os chamados e o inventário de TI, e o <strong>TPMobile</strong>, um app de escalas para um grupo
-            de voluntários que já passou por 13 versões.
+            de voluntários que já passou por 13 versões. Em Python, coloquei no ar o <strong>Maybe Going</strong>,
+            um site de eventos em Django, e criei jogos interativos para lives.
           </p>
           <p>Hoje estou aprofundando meus estudos em Python, JavaScript e segurança da informação.</p>
         </div>
@@ -95,7 +96,82 @@
     <section class="secao container revelar" id="projetos">
       <h2 class="secao-titulo"><span>02.</span> Projetos</h2>
 
-      <!-- Projeto 1: TPMobile -->
+      <!-- Projeto 1: Maybe Going -->
+      <article class="projeto">
+        <div class="projeto-cabecalho">
+          <h3>Maybe Going</h3>
+          <p class="projeto-sub">Site de eventos com Python e Django, no ar</p>
+        </div>
+
+        <div class="projeto-corpo">
+          <div class="projeto-info">
+            <h4>O problema</h4>
+            <p>Quem organiza um evento pergunta "quem vai?" e recebe um monte de "talvez". O projeto nasceu em Laravel e depois foi reescrito em Python com Django.</p>
+
+            <h4>A solução</h4>
+            <ul class="lista-check">
+              <li>Qualquer pessoa busca eventos; com conta, cria os seus e confirma presença nos dos outros</li>
+              <li>Lembrete automático por e-mail na véspera para quem confirmou "Vou"</li>
+              <li>Recuperação de senha segura e só o dono edita ou exclui o próprio evento</li>
+              <li>Deploy gratuito: Render (site), Neon (PostgreSQL) e Cloudinary (imagens)</li>
+              <li>Backup semanal criptografado e avisos de erro pelo Sentry</li>
+            </ul>
+
+            <h4>Qualidade</h4>
+            <p><strong>CI no GitHub Actions</strong> a cada envio: testes com pytest e cobertura mínima de 90%, Ruff e verificação de segurança das bibliotecas.</p>
+
+            <ul class="tags">
+              <li>Python</li><li>Django</li><li>PostgreSQL</li><li>pytest</li><li>GitHub Actions</li><li>Render</li>
+            </ul>
+            <a href="https://maybe-going.onrender.com" class="link-seta" target="_blank" rel="noopener">Ver o site no ar</a>
+          </div>
+
+          <div class="projeto-galeria">
+            <p class="galeria-legenda">Tela inicial (o primeiro acesso pode levar alguns segundos)</p>
+            <div class="galeria-grade galeria-uma">
+              <figure><img src="img/maybe-going-inicio.jpg" alt="Maybe Going, tela inicial com busca de eventos" loading="lazy"></figure>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Projeto 2: AlpDesk -->
+      <article class="projeto">
+        <div class="projeto-cabecalho">
+          <h3>AlpDesk</h3>
+          <p class="projeto-sub">Sistema de help desk e inventário de TI</p>
+        </div>
+
+        <div class="projeto-corpo">
+          <div class="projeto-info">
+            <h4>O problema</h4>
+            <p>Chamados chegavam por WhatsApp, e-mail e corredor, e os equipamentos das 9 lojas eram controlados em planilha.</p>
+
+            <h4>A solução</h4>
+            <ul class="lista-check">
+              <li>Abertura e acompanhamento de chamados, com painel "Minhas tarefas"</li>
+              <li>Inventário de equipamentos separado por loja, com importação de planilha</li>
+              <li>Tarefas vinculadas aos equipamentos</li>
+              <li>Usuários e grupos de acesso</li>
+              <li>Login e cadastro seguros com Laravel Jetstream</li>
+            </ul>
+
+            <ul class="tags">
+              <li>PHP</li><li>Laravel</li><li>MySQL</li><li>Jetstream</li><li>Bootstrap</li><li>Laragon</li>
+            </ul>
+          </div>
+
+          <!-- Espaço reservado até ter prints com dados fictícios -->
+          <div class="projeto-galeria">
+            <div class="placeholder">
+              <p>Prints em breve</p>
+              <small>Telas com dados fictícios, para preservar as informações da empresa.</small>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Projeto 3: TPMobile -->
       <article class="projeto">
         <div class="projeto-cabecalho">
           <h3>TPMobile</h3>
@@ -140,37 +216,81 @@
         </div>
       </article>
 
-      <!-- Projeto 2: AlpDesk -->
+      <!-- Projeto 4: Quiz Relâmpago -->
       <article class="projeto">
         <div class="projeto-cabecalho">
-          <h3>AlpDesk</h3>
-          <p class="projeto-sub">Sistema de help desk e inventário de TI</p>
+          <h3>Quiz Relâmpago</h3>
+          <p class="projeto-sub">Jogo de perguntas e respostas para lives do TikTok</p>
         </div>
 
         <div class="projeto-corpo">
           <div class="projeto-info">
             <h4>O problema</h4>
-            <p>Chamados chegavam por WhatsApp, e-mail e corredor, e os equipamentos das 9 lojas eram controlados em planilha.</p>
+            <p>Em uma live, quem assiste só comenta e vai embora. Faltava um jogo simples que fizesse o público participar e voltar.</p>
 
             <h4>A solução</h4>
             <ul class="lista-check">
-              <li>Abertura e acompanhamento de chamados, com painel "Minhas tarefas"</li>
-              <li>Inventário de equipamentos separado por loja, com importação de planilha</li>
-              <li>Tarefas vinculadas aos equipamentos</li>
-              <li>Usuários e grupos de acesso</li>
-              <li>Login e cadastro seguros com Laravel Jetstream</li>
+              <li>Pergunta com 4 opções (A, B, C e D) e cronômetro de 15 segundos</li>
+              <li>Modo ao vivo: lê as respostas do chat sozinho e mostra a foto de quem acertou</li>
+              <li>Pontuação: o 1º a acertar ganha 3 pontos e os demais ganham 1</li>
+              <li>Placar com os 5 melhores, salvo de uma live para a outra</li>
+              <li>Perguntas editáveis em um arquivo JSON, sem mexer no código</li>
             </ul>
+
+            <h4>Resultado</h4>
+            <p>Um jogo pronto para a live: tela vertical para capturar no TikTok LIVE Studio ou no OBS e <strong>versão .exe</strong> para jogar sem instalar nada.</p>
 
             <ul class="tags">
-              <li>PHP</li><li>Laravel</li><li>MySQL</li><li>Jetstream</li><li>Bootstrap</li><li>Laragon</li>
+              <li>Python</li><li>Pygame</li><li>TikTokLive</li><li>JSON</li><li>PyInstaller</li>
             </ul>
+            <a href="https://github.com/4lbert4rgolo/quiz-relampago" class="link-seta" target="_blank" rel="noopener">Ver código no GitHub</a>
           </div>
 
-          <!-- Espaço reservado até ter prints com dados fictícios -->
           <div class="projeto-galeria">
-            <div class="placeholder">
-              <p>Prints em breve</p>
-              <small>Telas com dados fictícios, para preservar as informações da empresa.</small>
+            <p class="galeria-legenda">Telas ilustrativas do jogo</p>
+            <div class="galeria-grade">
+              <figure><img src="img/jogo-quiz-pergunta.jpg" alt="Quiz Relâmpago, pergunta com cronômetro" loading="lazy"><figcaption>Pergunta</figcaption></figure>
+              <figure><img src="img/jogo-quiz-placar.jpg" alt="Quiz Relâmpago, resposta e placar" loading="lazy"><figcaption>Resposta e placar</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Projeto 5: Chute o Número -->
+      <article class="projeto">
+        <div class="projeto-cabecalho">
+          <h3>Chute o Número</h3>
+          <p class="projeto-sub">Jogo de adivinhação em que o público chuta pelo chat do TikTok</p>
+        </div>
+
+        <div class="projeto-corpo">
+          <div class="projeto-info">
+            <h4>O problema</h4>
+            <p>Para animar a live, eu precisava de um jogo rápido, que qualquer pessoa entendesse na hora e pudesse jogar só comentando um número.</p>
+
+            <h4>A solução</h4>
+            <ul class="lista-check">
+              <li>O jogo sorteia um número de 1 a 100 e a tela responde "mais alto" ou "mais baixo"</li>
+              <li>A faixa possível vai diminuindo a cada chute, e dá para revelar uma dica (par ou ímpar)</li>
+              <li>Modo ao vivo: lê os comentários sozinho, com limite de um chute a cada 3 segundos por pessoa</li>
+              <li>Comemoração com a foto de quem acertou e nova rodada automática</li>
+              <li>Ranking de vitórias salvo de uma live para a outra</li>
+            </ul>
+
+            <h4>Resultado</h4>
+            <p>Uma rodada dura poucos minutos e roda sozinha durante a live, com <strong>versão .exe</strong> e modo manual como plano B se a conexão cair.</p>
+
+            <ul class="tags">
+              <li>Python</li><li>Pygame</li><li>TikTokLive</li><li>PyInstaller</li>
+            </ul>
+            <a href="https://github.com/4lbert4rgolo/chute-o-numero" class="link-seta" target="_blank" rel="noopener">Ver código no GitHub</a>
+          </div>
+
+          <div class="projeto-galeria">
+            <p class="galeria-legenda">Telas ilustrativas do jogo</p>
+            <div class="galeria-grade">
+              <figure><img src="img/jogo-chute-rodada.jpg" alt="Chute o Número, rodada em andamento" loading="lazy"><figcaption>Rodada</figcaption></figure>
+              <figure><img src="img/jogo-chute-acerto.jpg" alt="Chute o Número, tela de acerto e ranking" loading="lazy"><figcaption>Acerto e ranking</figcaption></figure>
             </div>
           </div>
         </div>
@@ -192,14 +312,16 @@
           <h3>Desenvolvimento</h3>
           <ul class="tags">
             <li>PHP</li><li>Laravel</li><li>JavaScript</li><li>HTML e CSS</li>
-            <li>MySQL</li><li>Firebase</li><li>Python</li><li>Java</li>
+            <li>MySQL</li><li>Firebase</li><li>Python</li><li>Django</li>
+            <li>PostgreSQL</li><li>Pygame</li><li>Java</li>
           </ul>
         </div>
         <div class="card">
           <h3>Ferramentas e Sistemas</h3>
           <ul class="tags">
             <li>Git e GitHub</li><li>Laragon</li><li>Microwork Cloud (DMS)</li>
-            <li>Motocon</li><li>Bootstrap</li><li>Segurança da informação</li>
+            <li>Motocon</li><li>Bootstrap</li><li>GitHub Actions (CI/CD)</li>
+            <li>Render</li><li>Segurança da informação</li>
           </ul>
         </div>
       </div>

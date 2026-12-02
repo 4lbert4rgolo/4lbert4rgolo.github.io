@@ -1,14 +1,14 @@
 /* =========================================================
    VARIÁVEIS DE COR E FONTE
-   Mudando aqui, muda o site inteiro. Mesmas cores das capas
-   do LinkedIn e do WhatsApp (azul-escuro + verde).
+   Mudando aqui, muda o site inteiro. Tema verde: fundo
+   verde-escuro com destaque em verde vivo.
    ========================================================= */
 :root {
-  --fundo: #0B1B2E;
-  --fundo-claro: #12263D;
-  --borda: #24405F;
-  --texto: #E6EDF5;
-  --texto-suave: #9FB3C8;
+  --fundo: #06201A;
+  --fundo-claro: #0B2E25;
+  --borda: #1C4A3D;
+  --texto: #E6F4EE;
+  --texto-suave: #9CC2B4;
   --verde: #22C55E;
   --verde-escuro: #16A34A;
   --raio: 14px;
@@ -53,7 +53,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline
    ========================================================= */
 .topo {
   position: fixed; inset: 0 0 auto 0; z-index: 50;
-  background: rgba(11, 27, 46, .85);
+  background: rgba(6, 32, 26, .85);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid transparent;
   transition: border-color .3s;
@@ -189,6 +189,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline
   transition: transform .2s;
 }
 .galeria-grade img:hover { transform: scale(1.02); }
+/* Variação com uma imagem só, larga (ex.: print de site em desktop) */
+.galeria-uma { grid-template-columns: 1fr; }
+.galeria-uma img { aspect-ratio: auto; object-fit: contain; }
 .galeria-grade figcaption { font-size: .8rem; color: var(--texto-suave); text-align: center; margin-top: 6px; }
 
 .placeholder {
@@ -245,7 +248,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline
    LIGHTBOX E TOAST
    ========================================================= */
 .lightbox {
-  position: fixed; inset: 0; z-index: 100; background: rgba(4, 10, 18, .92);
+  position: fixed; inset: 0; z-index: 100; background: rgba(2, 14, 11, .92);
   display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px;
 }
 .lightbox[hidden] { display: none; }
