@@ -192,6 +192,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--verde); outline
 /* Variação com uma imagem só, larga (ex.: print de site em desktop) */
 .galeria-uma { grid-template-columns: 1fr; }
 .galeria-uma img { aspect-ratio: auto; object-fit: contain; }
+/* Imagens largas lado a lado, sem cortar (ex.: prints de sistema) */
+.galeria-auto { margin-top: 12px; }
+.galeria-auto img { aspect-ratio: auto; object-fit: contain; }
 .galeria-grade figcaption { font-size: .8rem; color: var(--texto-suave); text-align: center; margin-top: 6px; }
 
 .placeholder {

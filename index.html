@@ -3,15 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Albert Argolo | Analista de TI e Desenvolvedor PHP</title>
-  <meta name="description" content="Portfólio de Albert Argolo: Analista de TI, suporte e infraestrutura, desenvolvedor PHP e Laravel. Projetos AlpDesk e TPMobile.">
+  <title>Albert Argolo | Analista de TI e Desenvolvedor PHP, Laravel e Python</title>
+  <meta name="description" content="Portfólio de Albert Argolo: Analista de TI, suporte e infraestrutura, desenvolvedor PHP, Laravel e Python. Projetos Maybe Going, AlpDesk, TPMobile e jogos para lives.">
+
+  <!-- Ícone da aba do navegador (favicon) -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <!-- Open Graph: cartão que aparece ao compartilhar o link (WhatsApp, LinkedIn etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://4lbert4rgolo.github.io/">
+  <meta property="og:title" content="Albert Argolo | Analista de TI e Desenvolvedor">
+  <meta property="og:description" content="Suporte, infraestrutura e desenvolvimento: PHP, Laravel e Python. Veja meus projetos.">
+  <meta property="og:image" content="https://4lbert4rgolo.github.io/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
 
   <!-- Fontes do Google: Space Grotesk para títulos e Inter para o texto -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
 
@@ -42,7 +57,7 @@
       <div class="hero-texto">
         <p class="hero-ola">Olá, eu sou</p>
         <h1>Albert Argolo</h1>
-        <p class="hero-titulo">Analista de TI <span>|</span> Suporte e Infraestrutura <span>|</span> Desenvolvedor PHP &amp; Laravel</p>
+        <p class="hero-titulo">Analista de TI <span>|</span> Suporte e Infraestrutura <span>|</span> Desenvolvedor PHP, Laravel e Python</p>
         <p class="hero-resumo">
           Atuo no TI de uma concessionária com 9 lojas, entre o suporte aos usuários e o desenvolvimento
           de sistemas que resolvem problemas reais da operação.
@@ -149,10 +164,10 @@
 
             <h4>A solução</h4>
             <ul class="lista-check">
-              <li>Abertura e acompanhamento de chamados, com painel "Minhas tarefas"</li>
+              <li>Abertura e acompanhamento de chamados com prioridade, prazo e painel "Minhas tarefas"</li>
               <li>Inventário de equipamentos separado por loja, com importação de planilha</li>
-              <li>Tarefas vinculadas aos equipamentos</li>
-              <li>Usuários e grupos de acesso</li>
+              <li>Central de Ajuda com tutoriais, circulares e documentos da empresa</li>
+              <li>Chat interno, usuários e grupos de acesso</li>
               <li>Login e cadastro seguros com Laravel Jetstream</li>
             </ul>
 
@@ -161,11 +176,14 @@
             </ul>
           </div>
 
-          <!-- Espaço reservado até ter prints com dados fictícios -->
           <div class="projeto-galeria">
-            <div class="placeholder">
-              <p>Prints em breve</p>
-              <small>Telas com dados fictícios, para preservar as informações da empresa.</small>
+            <p class="galeria-legenda">Telas do sistema</p>
+            <div class="galeria-grade galeria-uma">
+              <figure><img src="img/alpdesk-inicio.jpg" alt="AlpDesk, tela inicial com atalhos, comunicados e minhas tarefas" loading="lazy"><figcaption>Tela inicial</figcaption></figure>
+            </div>
+            <div class="galeria-grade galeria-auto">
+              <figure><img src="img/alpdesk-tarefas.jpg" alt="AlpDesk, busca e lista de tarefas em aberto" loading="lazy"><figcaption>Tarefas em aberto</figcaption></figure>
+              <figure><img src="img/alpdesk-central-ajuda.jpg" alt="AlpDesk, Central de Ajuda com tutoriais" loading="lazy"><figcaption>Central de Ajuda</figcaption></figure>
             </div>
           </div>
         </div>
@@ -398,6 +416,6 @@
   <!-- Aviso rápido (toast) que aparece ao copiar o e-mail -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/script.js"></script>
+  <script src="js/script.js?v=3"></script>
 </body>
 </html>
