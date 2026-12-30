@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
 
@@ -91,7 +91,7 @@
           <p>
             Fora do suporte, gosto de criar sistemas: desenvolvi o <strong>AlpDesk</strong>, para organizar
             os chamados e o inventário de TI, e o <strong>TPMobile</strong>, um app de escalas para um grupo
-            de voluntários que já passou por 13 versões. Em Python, coloquei no ar o <strong>Maybe Going</strong>,
+            de voluntários que já está na versão 3.51. Em Python, coloquei no ar o <strong>Maybe Going</strong>,
             um site de eventos em Django, e criei jogos interativos para lives.
           </p>
           <p>Hoje estou aprofundando meus estudos em Python, JavaScript e segurança da informação.</p>
@@ -101,7 +101,7 @@
         <ul class="numeros">
           <li><strong class="contador" data-alvo="9">0</strong><span>lojas atendidas</span></li>
           <li><strong class="contador" data-alvo="3">0</strong><span>anos na área de TI</span></li>
-          <li><strong class="contador" data-alvo="13">0</strong><span>versões do TPMobile</span></li>
+          <li><strong class="contador" data-alvo="162">0</strong><span>commits no TPMobile</span></li>
           <li><strong class="contador" data-alvo="11">0</strong><span>certificações</span></li>
         </ul>
       </div>
@@ -127,13 +127,16 @@
             <ul class="lista-check">
               <li>Qualquer pessoa busca eventos; com conta, cria os seus e confirma presença nos dos outros</li>
               <li>Lembrete automático por e-mail na véspera para quem confirmou "Vou"</li>
-              <li>Recuperação de senha segura e só o dono edita ou exclui o próprio evento</li>
+              <li>Empurrãozinho por e-mail para quem marcou "Talvez"</li>
+              <li>Lista de espera para eventos esgotados, comentários na página do evento e botão "Adicionar à agenda" (.ics e Google Agenda)</li>
+              <li>Entrada gratuita ou com bilheteria e opcionais do evento por categoria</li>
+              <li>Recuperação de senha segura, proteção contra tentativas de login e só o dono edita ou exclui o próprio evento</li>
               <li>Deploy gratuito: Render (site), Neon (PostgreSQL) e Cloudinary (imagens)</li>
               <li>Backup semanal criptografado e avisos de erro pelo Sentry</li>
             </ul>
 
             <h4>Qualidade</h4>
-            <p><strong>CI no GitHub Actions</strong> a cada envio: testes com pytest e cobertura mínima de 90%, Ruff e verificação de segurança das bibliotecas.</p>
+            <p><strong>CI no GitHub Actions</strong> a cada envio: testes com pytest e cobertura mínima de 90%, Ruff e verificação de segurança das bibliotecas. O Dependabot abre sozinho as atualizações das bibliotecas, e cada uma só entra depois dos testes passarem.</p>
 
             <ul class="tags">
               <li>Python</li><li>Django</li><li>PostgreSQL</li><li>pytest</li><li>GitHub Actions</li><li>Render</li>
@@ -154,7 +157,7 @@
       <article class="projeto">
         <div class="projeto-cabecalho">
           <h3>AlpDesk</h3>
-          <p class="projeto-sub">Sistema de help desk e inventário de TI</p>
+          <p class="projeto-sub">Sistema de help desk e inventário de TI · entrada no ar prevista para 01/01/2027</p>
         </div>
 
         <div class="projeto-corpo">
@@ -164,15 +167,17 @@
 
             <h4>A solução</h4>
             <ul class="lista-check">
-              <li>Abertura e acompanhamento de chamados com prioridade, prazo e painel "Minhas tarefas"</li>
-              <li>Inventário de equipamentos separado por loja, com importação de planilha</li>
-              <li>Central de Ajuda com tutoriais, circulares e documentos da empresa</li>
+              <li>Chamados com prioridade, prazo, linha do tempo e painel "Minhas tarefas"</li>
+              <li>Participantes que acompanham o chamado e registram "Autorizo / Não autorizo" (ex.: aprovação do gerente)</li>
+              <li>Avisos por e-mail a cada novidade e painel de indicadores por técnico, loja e tipo de equipamento</li>
+              <li>Inventário por loja e setor, com importação de planilha, histórico e etiqueta com QR Code</li>
+              <li>Central de Ajuda com tutoriais em vídeo, circulares e documentos, e termo LGPD com aceite</li>
               <li>Chat interno, usuários e grupos de acesso</li>
               <li>Login e cadastro seguros com Laravel Jetstream</li>
             </ul>
 
             <ul class="tags">
-              <li>PHP</li><li>Laravel</li><li>MySQL</li><li>Jetstream</li><li>Bootstrap</li><li>Laragon</li>
+              <li>PHP</li><li>Laravel</li><li>Livewire</li><li>MySQL</li><li>Jetstream</li><li>GitHub Actions</li>
             </ul>
           </div>
 
@@ -203,22 +208,21 @@
 
             <h4>A solução</h4>
             <ul class="lista-check">
-              <li>Votação em dois passos: primeiro os horários, depois os locais</li>
-              <li>Geração automática da escala, com equilíbrio entre as semanas</li>
-              <li>Lembrete pelo WhatsApp para quem ainda não votou</li>
-              <li>"Minha escala" integrada ao Google Agenda</li>
-              <li>Pedidos de troca com sugestão de substitutos</li>
-              <li>Perfis de acesso, auditoria, backup e aviso de privacidade</li>
-              <li>Instalável no celular (PWA) e funcional com internet fraca</li>
+              <li>Votação pelo celular e escala gerada automaticamente, com equilíbrio entre as semanas</li>
+              <li>Modo mês: cria, vota, gera e publica o mês inteiro de uma vez, com uma imagem por ponto para o grupo</li>
+              <li>Escala dos responsáveis por cada saída, com rodízio automático</li>
+              <li>Cadastro de áreas com mapa, para organizar onde cada equipe atua</li>
+              <li>Avisos no celular, pedidos de troca com substitutos sugeridos e "Minha escala" no Google Agenda</li>
+              <li>Abertura instantânea, funciona com internet fraca e pode ser instalado no celular (PWA)</li>
+              <li>Auditoria, backup automático diário e pesquisa de satisfação</li>
             </ul>
 
             <h4>Resultado</h4>
-            <p><strong>13 versões e 22 commits</strong> em duas semanas, cada uma nascida de um pedido real de quem usa.</p>
+            <p>Da v2.0 à <strong>v3.51 em menos de dois meses, com 162 commits</strong>. Cada versão nasceu de um pedido real de quem usa, e toda mudança passa por testes automáticos (incluindo um robô que usa o app de ponta a ponta) antes de ser publicada.</p>
 
             <ul class="tags">
-              <li>JavaScript</li><li>Firebase</li><li>PWA</li><li>GitHub Actions</li>
+              <li>JavaScript</li><li>Firebase</li><li>PWA</li><li>Playwright</li><li>GitHub Actions</li>
             </ul>
-            <a href="https://github.com/4lbert4rgolo/TPMobile" class="link-seta" target="_blank" rel="noopener">Ver código no GitHub</a>
           </div>
 
           <!-- Galeria antes/depois: clique abre a imagem ampliada (lightbox) -->
@@ -416,6 +420,6 @@
   <!-- Aviso rápido (toast) que aparece ao copiar o e-mail -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/script.js?v=3"></script>
+  <script src="js/script.js?v=5"></script>
 </body>
 </html>
