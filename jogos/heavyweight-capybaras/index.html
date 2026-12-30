@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Heavyweight Capybaras: Briga no Brejo</title>
+<meta name="claude:search" content="Jogo de briga de rua 2D em pixel art, com rolagem lateral, no estilo dos beat 'em up de fliperama. Duas capivaras enfrentam ratos, quatis, tatus, macacos, um jacaré mafioso e uma onça para recuperar a melancia de ouro. Tem abertura em desenho animado e duas fases: a feira do brejo e a Floresta Amazônica. Joga-se com teclado, controle ou toque, sozinho ou em dupla no mesmo teclado. Side-scrolling beat 'em up, brawler, capybara game.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+  <canvas id="tela" width="480" height="270" aria-label="Jogo Heavyweight Capybaras: Briga no Brejo"></canvas>
+  <button id="pausa" aria-label="Pausar">II</button>
+  <div id="direcional" aria-hidden="true"><i></i></div>
+  <div id="botoes">
+    <button data-botao="especial">Especial</button>
+    <button data-botao="pulo">Pulo</button>
+    <button data-botao="soco">Soco</button>
+  </div>
+</main>
+<!-- A ordem importa: cada arquivo usa o que veio antes -->
+<script src="js/config.js"></script>
+<script src="js/fonte.js"></script>
+<script src="js/desenhos.js"></script>
+<script src="js/cenario.js"></script>
+<script src="js/elenco.js"></script>
+<script src="js/amazonia.js"></script>
+<script src="js/cenas.js"></script>
+<script src="js/som.js"></script>
+<script src="js/entrada.js"></script>
+<script src="js/jogo.js"></script>
+</body>
+</html>
